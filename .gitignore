@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.asar*
+*.exe
+*.zip
+*.log
+*.json
+*.js
+.env
+.venv/
